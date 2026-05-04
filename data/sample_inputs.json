@@ -1,0 +1,18 @@
+[
+  {
+    "id": "production_login_incident",
+    "text": "Customer Acme Corp reported that their production login system is failing for all users. Sarah from support needs to escalate this to engineering today. The customer is frustrated and says this is blocking their launch."
+  },
+  {
+    "id": "sales_follow_up_note",
+    "text": "Sales spoke with Globex about a possible enterprise plan upgrade. The account is interested but wants a follow-up tomorrow with pricing, security details, and implementation timeline."
+  },
+  {
+    "id": "sensitive_support_ticket",
+    "text": "A customer accidentally pasted an API key into a support ticket and asked the team to remove it immediately."
+  },
+  {
+    "id": "general_customer_message",
+    "text": "The customer asked whether onboarding documentation can be sent again before their implementation meeting next week."
+  }
+]

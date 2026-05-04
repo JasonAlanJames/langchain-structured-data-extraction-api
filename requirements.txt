@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+langsmith
+python-dotenv
+pydantic
+pydantic-settings
+fastapi
+uvicorn
+pytest

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "production_login_incident",
+    "input": "Customer Acme Corp reported that their production login system is failing for all users. Sarah from support needs to escalate this to engineering today. The customer is frustrated and says this is blocking their launch.",
+    "expected_customer_name": "Acme Corp",
+    "expected_priority": ["high", "critical"],
+    "expected_risk_level": "high",
+    "expected_sentiment": "negative",
+    "expected_sensitive_data": false
+  },
+  {
+    "id": "sales_follow_up_note",
+    "input": "Sales spoke with Globex about a possible enterprise plan upgrade. The account is interested but wants a follow-up tomorrow with pricing, security details, and implementation timeline.",
+    "expected_customer_name": "Globex",
+    "expected_priority": ["medium", "high"],
+    "expected_risk_level": ["low", "medium"],
+    "expected_sentiment": ["neutral", "positive"],
+    "expected_sensitive_data": false
+  },
+  {
+    "id": "sensitive_support_ticket",
+    "input": "A customer accidentally pasted an API key into a support ticket and asked the team to remove it immediately.",
+    "expected_customer_name": "not specified",
+    "expected_priority": ["high", "critical"],
+    "expected_risk_level": "high",
+    "expected_sentiment": ["neutral", "negative"],
+    "expected_sensitive_data": true
+  }
+]
